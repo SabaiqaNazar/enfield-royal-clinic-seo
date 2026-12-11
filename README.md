@@ -42,6 +42,10 @@ Organic digital marketing and SEO for Enfield Royal Clinic, an aesthetic clinic.
 
 Healthcare SEO · Clinic marketing · Keyword research · On-page SEO · Pinterest SEO · Quora marketing · Reddit marketing · Organic lead generation
 
+## Available worldwide
+
+I offer healthcare SEO, clinic marketing, local SEO and organic lead generation for clinics and businesses in the **United Kingdom, United States, Germany, Australia** and worldwide, as a remote freelancer or in-house SEO specialist.
+
 ---
 
 By **Sabaiqa Nazar** · [GitHub](https://github.com/SabaiqaNazar) · [LinkedIn](https://www.linkedin.com/in/sabaiqa-nazar/)
